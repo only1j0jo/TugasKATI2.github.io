@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Form Input Data Mahasiswa</title>
+    <style>
+    
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        /* Kontainer utama */
+        .container {
+            width: 90%;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .header, .footer {
+            background-color: #888;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        .sub-header {
+            background-color: #eee;
+            text-align: center;
+            font-weight: bold;
+            padding: 10px;
+        }
+        /* Kontainer form */
+        .form-box {
+            border: 1px solid black;
+            padding: 10px;
+        }
+        .form-box h3 {
+            background-color: #333;
+            color: white;
+            display: inline-block;
+            padding: 5px 10px;
+            margin-bottom: 10px;
+        }
+        /* Gaya tabel form */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 10px;
+            vertical-align: top;
+        }
+        .label {
+            font-weight: bold;
+        }
+        .left {
+            background-color: #aaa;
+        }
+        .right input[type="text"], .right select {
+            padding: 5px;
+            width: 70%;
+        }
+        .program-label {
+            margin-left: 10px;
+            font-style: italic;
+            color: #555;
+        }
+        /* button aksi */
+        .button-container {
+            text-align: right;
+            margin-top: 10px;
+        }
+        .button-container input {
+            background-color: #333;
+            color: white;
+            padding: 5px 15px;
+            border: none;
+            cursor: pointer;
+            margin-left: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h2>DATA MAHASISWA<br>FAKULTAS TEKNIK DAN ILMU KOMPUTER<br>UNIVERSITAS KOMPUTER INDONESIA</h2>
+    </div>
+    <div class="sub-header">FORM INPUT DATA MAHASISWA</div>
+
+    <div class="container">
+        <div class="form-box">
+            <h3>
+                <a href="index.html" style="background-color:#333; color:white; text-decoration:none; padding:5px 10px;">VIEW DATA MAHASISWA</a>
+            </h3>
+            <p>Semua data wajib diisi.</p>
+
+            <form action="#" method="post">
+                <table border="1">
+                    <tr>
+                        <td class="left label">Nama Mahasiswa</td>
+                        <td class="right"><input type="text" name="nama" placeholder="Nama Mahasiswa" required></td>
+                        <td class="left label">Angkatan</td>
+                        <td class="right"><input type="text" name="angkatan" placeholder="Tahun Angkatan" required></td>
+                    </tr>
+                    <tr>
+                        <td class="left label">Jenis Kelamin</td>
+                        <td class="right">
+                            <input type="radio" name="gender" value="Perempuan" required>Perempuan
+                            <input type="radio" name="gender" value="Laki-Laki">Laki-Laki
+                        </td>
+                        <td class="left label">Semester</td>
+                        <td class="right"><input type="text" name="semester" placeholder="Semester" required></td>
+                    </tr>
+                    <tr>
+                        <td class="left label">Dosen Wali</td>
+                        <td class="right">
+                            <select name="dosen" required>
+                                <option value="">Pilih Dosen Wali ...</option>
+                                <option value="D001">Nizar Rabbi Radliya, M.Kom</option>
+                                <option value="D002">Bimo Setiawan, M.Kom</option>
+                            </select>
+                        </td>
+                        <td class="left label">Program Studi</td>
+                        <td class="right">
+                            <div>
+                                <select name="program" required>
+                                    <option value="">Pilih Program ...</option>
+                                    <option value="S1">Strata 1</option>
+                                    <option value="D3">Diploma 3</option>
+                                </select>
+                                <span class="program-label">- Program</span>
+                            </div><br>
+                            <div>
+                                <select name="jurusan" required>
+                                    <option value="">Pilih Jurusan ...</option>
+                                    <option value="SI">Sistem Informasi</option>
+                                    <option value="MI">Manajemen Informatika</option>
+                                </select>
+                                <span class="program-label">- Jurusan</span>
+                            </div><br>
+                            <div>
+                                <select name="fakultas" required>
+                                    <option value="">Pilih Fakultas ...</option>
+                                    <option value="F1">Teknik dan Ilmu Komputer</option>
+                                    <option value="F2">Manajemen</option>
+                                </select>
+                                <span class="program-label">- Fakultas</span>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+                <div class="button-container">
+                    <input type="submit" value="SAVE">
+                    <input type="reset" value="RESET">
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="footer">
+        <p>UNIKOM - copyright &copy; 2015</p>
+    </div>
+</body>
+</html>
